@@ -1,0 +1,82 @@
+{
+  "treat_delay_h": 6.0,
+  "background": {
+    "B_p": 20503775.78946331,
+    "B_b": 4506981.6711509,
+    "B_r": 758.0163911567072,
+    "M": 0.22014861869991884,
+    "A": 0.0,
+    "N": 0.1953964290643503,
+    "vol_ml": 0.01,
+    "in_vivo": true,
+    "vitrectomized": false
+  },
+  "rates_per_particle_per_h": {
+    "lam_p": 5.665193250628713,
+    "lam_b": 1.0489861176317723,
+    "lam_r": 4.1887985775319645e-06,
+    "c_P": 0.03850817669777474,
+    "d_Ip": 0.29884886964854346,
+    "d_Ib": 0.021122524222232056
+  },
+  "offspring_mean_R0": 35.30607883149396,
+  "p_est_single_particle": 0.88275,
+  "p_est_single_particle_se": 0.005086807385285981,
+  "analytic_upper_bound": 0.8826519707873491,
+  "dose_response": [
+    {
+      "dose_pfu": 1,
+      "p_est": 0.892,
+      "se": 0.004907545211202847,
+      "p_est_branching": 0.88275,
+      "abs_dev": 0.00924999999999998,
+      "median_est_time_h": 0.8382667679220577
+    },
+    {
+      "dose_pfu": 2,
+      "p_est": 0.98725,
+      "se": 0.0017739389434250576,
+      "p_est_branching": 0.9862524375,
+      "abs_dev": 0.0009975624999999377,
+      "median_est_time_h": 0.6961675707241479
+    },
+    {
+      "dose_pfu": 3,
+      "p_est": 0.99875,
+      "se": 0.0005586674995021577,
+      "p_est_branching": 0.998388098296875,
+      "abs_dev": 0.0003619017031250005,
+      "median_est_time_h": 0.6068798189436496
+    },
+    {
+      "dose_pfu": 5,
+      "p_est": 1.0,
+      "se": 0.0,
+      "p_est_branching": 0.9999778402805924,
+      "abs_dev": 2.2159719407555123e-05,
+      "median_est_time_h": 0.5328752941938733
+    },
+    {
+      "dose_pfu": 10,
+      "p_est": 1.0,
+      "se": 0.0,
+      "p_est_branching": 0.9999999995089468,
+      "abs_dev": 4.910531981039412e-10,
+      "median_est_time_h": 0.45878719804775125
+    }
+  ],
+  "reps": 4000,
+  "smoluchowski_limit": [
+    {
+      "D_phage_cm2_s": 5.0458151879787764e-08,
+      "k_ml_per_cell_h": 1.2440567922666666e-07,
+      "cell_radius_um": 0.5
+    },
+    {
+      "D_phage_cm2_s": 5.0458151879787764e-08,
+      "k_ml_per_cell_h": 2.385393298933333e-07,
+      "cell_radius_um": 1.0
+    }
+  ],
+  "delta_ads_over_limit": 1.15829955640251
+}

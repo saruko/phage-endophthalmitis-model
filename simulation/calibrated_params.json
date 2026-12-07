@@ -1,0 +1,80 @@
+{
+  "params": {
+    "r_p": 0.72,
+    "r_b": 0.08,
+    "cost_r": 0.103,
+    "K_cap_p": 1500000000.0,
+    "K_cap_b": 1200000000.0,
+    "k_att": 0.17557804797049906,
+    "k_det": 0.015,
+    "mu_res": 1.2489995996796802e-05,
+    "k_eps": 0.6,
+    "K_B_eps": 15000000.0,
+    "M_max": 1.48,
+    "k_deg_M": 0.005,
+    "k_depol": 0.3,
+    "K_P_depol": 200000000.0,
+    "tau_lat": 0.5,
+    "k_lys_b": 1.25,
+    "delta_ads": 3.994e-08,
+    "ads_res_frac": 0.02,
+    "kappa_P_M": 0.85,
+    "burst_eff": 40.0,
+    "t_half_P_normal": 18.0,
+    "hill_A": 1.5,
+    "k_kill_A": 0.65,
+    "eta_bio_A": 0.050156,
+    "kappa_A_M": 8.0,
+    "t_half_A_normal": 25.0,
+    "t_half_A_vitrect": 10.0,
+    "k_inf_N": 0.08902036507084828,
+    "K_B_N": 5000000.0,
+    "k_pamp_lys": 0.12,
+    "k_deg_N": 0.06928203230275509,
+    "N_max": 0.55,
+    "k_phag_p": 1.5294489826634599,
+    "res_phag_gain": 1.7627343832676148,
+    "k_phag_b": 0.12,
+    "k_dmg_B": 0.028,
+    "k_dmg_N": 0.032,
+    "k_heal_D": 0.045
+  },
+  "strains": {
+    "GU02": {
+      "name": "GU02",
+      "esp_positive": true,
+      "esp_factor": 1.0,
+      "bio_cap_factor": 1.0,
+      "vcm_mic_ug_ml": 2.0,
+      "phage_suscept": 1.0,
+      "notes": "眼内炎患者由来 esp陽性 VCM感受性株 (TVST 2024 / Microorganisms 2021 主対象株)"
+    },
+    "EF24": {
+      "name": "EF24",
+      "esp_positive": true,
+      "esp_factor": 1.18,
+      "bio_cap_factor": 0.08,
+      "vcm_mic_ug_ml": 2.0,
+      "phage_suscept": 0.72,
+      "notes": "esp陽性 VCM感受性株 (TVST 2024: ODは高値だがIOL上CFUはGU02よりやや低め、ファージ溶菌はやや緩徐)"
+    },
+    "GU03": {
+      "name": "GU03",
+      "esp_positive": false,
+      "esp_factor": 0.2,
+      "bio_cap_factor": 0.3,
+      "vcm_mic_ug_ml": 2.0,
+      "phage_suscept": 1.1,
+      "notes": "眼内炎患者由来 esp陰性 VCM感受性株 (低バイオフィルム形成能)"
+    },
+    "VRE2": {
+      "name": "VRE2",
+      "esp_positive": true,
+      "esp_factor": 0.92,
+      "bio_cap_factor": 0.6,
+      "vcm_mic_ug_ml": 256.0,
+      "phage_suscept": 0.88,
+      "notes": "バンコマイシン耐性 E. faecalis 株 (Microorganisms 2021 / AAC 2019 参照株)"
+    }
+  }
+}

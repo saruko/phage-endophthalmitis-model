@@ -1,0 +1,481 @@
+{
+  "sources": [
+    {
+      "id": "Kishimoto_2024_TVST",
+      "citation": "Kishimoto T, Fukuda K, Ishida W, Kuwana A, Todokoro D, Uchiyama J, Matsuzaki S, Yamashiro K. Disruption of the Enterococcus faecalis-Induced Biofilm on the Intraocular Lens Using Bacteriophages. Transl Vis Sci Technol. 2024;13(12):25.",
+      "doi": "10.1167/tvst.13.12.25",
+      "access": "Local PDF (previous research/2024-TVST-Biofilm.pdf)",
+      "evidence_tier": "T1",
+      "role": "Primary in vitro IOL & plate biofilm dataset (phiEF14H1 vs vancomycin; strains EF24, GU02, GU03)"
+    },
+    {
+      "id": "Kishimoto_2021_Microorg",
+      "citation": "Kishimoto T, Ishida W, Nasukawa T, Ujihara T, Nakajima I, Suzuki T, Uchiyama J, Todokoro D, Daibata M, Fukushima A, Matsuzaki S, Fukuda K. In Vitro and In Vivo Evaluation of Three Newly Isolated Bacteriophage Candidates, phiEF7H, phiEF14H1, phiEF19G, for Treatment of Enterococcus faecalis Endophthalmitis. Microorganisms. 2021;9(2):212.",
+      "doi": "10.3390/microorganisms9020212",
+      "pmcid": "PMC7909552",
+      "pmid": "33498561",
+      "access": "Europe PMC Full-Text XML + PMC Fig 4",
+      "evidence_tier": "T1",
+      "role": "Primary in vivo mouse endophthalmitis dataset for phiEF14H1 (CFU and MPO at 24h after 6h treatment)"
+    },
+    {
+      "id": "Kishimoto_2019_AAC",
+      "citation": "Kishimoto T, Ishida W, Fukuda K, Nakajima I, Suzuki T, Uchiyama J, Matsuzaki S, Todokoro D, Daibata M, Fukushima A. Therapeutic Effects of Intravitreously Administered Bacteriophage in a Mouse Model of Endophthalmitis Caused by Vancomycin-Sensitive or -Resistant Enterococcus faecalis. Antimicrob Agents Chemother. 2019;63(11):e01088-19.",
+      "doi": "10.1128/AAC.01088-19",
+      "pmcid": "PMC6811408",
+      "pmid": "31451497",
+      "access": "Europe PMC Abstract/Metadata only (Non-OA full text)",
+      "evidence_tier": "T2",
+      "role": "Supporting in vivo design anchor (1e4 CFU infection, 6h phage treatment, >1e7 CFU vehicle at 24h)"
+    },
+    {
+      "id": "Uchiyama_2008_FEMS",
+      "citation": "Uchiyama J, Rashel M, Maeda Y, Takemura I, Sugihara S, Akechi K, Muraoka A, Wakiguchi H, Matsuzaki S. Isolation and characterization of a novel Enterococcus faecalis bacteriophage phiEF24C as a therapeutic candidate. FEMS Microbiol Lett. 2008;278(2):200-206.",
+      "doi": "10.1111/j.1574-6968.2007.00996.x",
+      "access": "Literature-fixed kinetic reference",
+      "evidence_tier": "T3",
+      "role": "Phage one-step growth reference (latent period ~30 min, burst size ~110-120 virions/cell)"
+    },
+    {
+      "id": "Intravitreal_VCM_PK",
+      "citation": "Intravitreal vancomycin pharmacokinetics in phakic vs inflamed/vitrectomized eyes (half-life ~25-30h normal, ~8-15h vitrectomized/inflamed; standard 1 mg/0.1 mL -> peak ~150-200 ug/mL).",
+      "access": "Literature PK/PD synthesis",
+      "evidence_tier": "T3",
+      "role": "Intravitreal vancomycin clearance and planktonic MIC vs biofilm MBEC parameters"
+    },
+    {
+      "id": "Uchiyama_2011_PLoSOne",
+      "citation": "Uchiyama J, Takemura I, Satoh M, Kato S, Ujihara T, Akechi K, Matsuzaki S, Daibata M. Improved adsorption of an Enterococcus faecalis bacteriophage phiEF24C with a spontaneous point mutation. PLoS One. 2011;6(10):e26648.",
+      "doi": "10.1371/journal.pone.0026648",
+      "pmid": "22046321",
+      "pmcid": "PMC3201976",
+      "access": "Europe PMC / PMC full text via PubMed",
+      "evidence_tier": "T1",
+      "role": "phiEF24C および吸着改善変異株 phiEF24C-P2 の EOP（EF24 基準の相対値）。潜伏期 約30 min・バーストサイズ 110-120 は本論文が引用する既報値（T2）"
+    },
+    {
+      "id": "Imamura_2021_TVST",
+      "citation": "Imamura T, Kakinoki M, Hira D, et al. Pharmacokinetics of Intravitreal Vancomycin and Ceftazidime in Silicone Oil-Filled Macaque Eyes. Transl Vis Sci Technol. 2021;10(3):1.",
+      "doi": "10.1167/tvst.10.3.1",
+      "pmid": "34003935",
+      "pmcid": "PMC7938004",
+      "access": "PMC full text",
+      "evidence_tier": "T1",
+      "role": "カニクイザルの正常眼・硝子体切除眼・シリコーンオイル眼における VCM 半減期と Cmax（房水中）。硝子体内濃度ではない点に注意"
+    },
+    {
+      "id": "Aguilar_1995_Retina",
+      "citation": "Aguilar HE, Meredith TA, Shaarawy A, Kincaid M, Dick J. Vancomycin levels after intravitreal injection. Effects of inflammation and surgery. Retina. 1995;15(5):428-432.",
+      "pmid": "8594637",
+      "access": "抄録のみ（本文は Imamura 2021 の引用で確認）",
+      "evidence_tier": "T2",
+      "role": "ウサギ有水晶体/無水晶体/硝子体切除眼の VCM 硝子体内半減期"
+    },
+    {
+      "id": "Coco_1998_JOculPharmacolTher",
+      "citation": "Coco RM, Lopez MI, Pastor JC, Nozal MJ. Pharmacokinetics of intravitreal vancomycin in normal and infected rabbit eyes. J Ocul Pharmacol Ther. 1998;14(6):555-563.",
+      "doi": "10.1089/jop.1998.14.555",
+      "pmid": "9867338",
+      "access": "抄録のみ",
+      "evidence_tier": "T2",
+      "role": "ウサギ正常眼と S. aureus 感染眼の VCM 半減期。正常眼 69 h は他報告より長く外れ値"
+    },
+    {
+      "id": "Coco_2000_JOculPharmacolTher",
+      "citation": "Coco RM, Lopez MI, Pastor JC. Pharmacokinetics of 0.5 mg of a single and a multiple dose of intravitreal vancomycin in infected rabbit eyes. J Ocul Pharmacol Ther. 2000;16(4):373-381.",
+      "doi": "10.1089/jop.2000.16.373",
+      "pmid": "10977133",
+      "access": "抄録のみ",
+      "evidence_tier": "T2",
+      "role": "感染眼 0.5 mg 単回・反復投与の半減期"
+    },
+    {
+      "id": "Park_1999_ArchOphthalmol",
+      "citation": "Park SS, Vallar RV, Hong CH, von Gunten S, Ruoff K, D'Amico DJ. Intravitreal dexamethasone effect on intravitreal vancomycin elimination in endophthalmitis. Arch Ophthalmol. 1999;117(8):1058-1062.",
+      "doi": "10.1001/archopht.117.8.1058",
+      "pmid": "10448749",
+      "access": "抄録のみ",
+      "evidence_tier": "T2",
+      "role": "ウサギ非感染眼・S. pneumoniae 感染眼の半減期とデキサメタゾン併用の影響"
+    },
+    {
+      "id": "Lefevre_2012_AAC",
+      "citation": "Lefevre S, Saleh M, Marcellin L, et al. Daptomycin versus vancomycin in a methicillin-resistant Staphylococcus aureus endophthalmitis rabbit model. Antimicrob Agents Chemother. 2012;56(5):2485-2492.",
+      "doi": "10.1128/AAC.05745-11",
+      "pmid": "22371888",
+      "pmcid": "PMC3346597",
+      "access": "抄録のみ（PMC は全文を返さず）",
+      "evidence_tier": "T2",
+      "role": "ウサギ MRSA 眼内炎モデルの VCM 終末相半減期と硝子体内殺菌。E. faecalis ではないため参考値"
+    },
+    {
+      "id": "LaPlante_2009_AAC",
+      "citation": "LaPlante KL, Mermel LA. In vitro activities of telavancin and vancomycin against biofilm-producing Staphylococcus aureus, S. epidermidis, and Enterococcus faecalis strains. Antimicrob Agents Chemother. 2009;53(7):3166-3169.",
+      "doi": "10.1128/AAC.01642-08",
+      "pmid": "19451302",
+      "pmcid": "PMC2704672",
+      "access": "抄録のみ（PMC は全文を返さず）",
+      "evidence_tier": "T2",
+      "role": "E. faecalis バイオフィルムに対する VCM の MBEC >=512 ug/mL（下限値）。バイオフィルム形成時間は未確認"
+    },
+    {
+      "id": "Lee_2021_ExpEyeRes",
+      "citation": "Lee SM, Park JH, Jang CH, Byon I. Intravitreal injection of povidone-iodine for the treatment of vancomycin-resistant Enterococcus faecalis endophthalmitis in rabbit eyes. Exp Eye Res. 2021;208:108614.",
+      "doi": "10.1016/j.exer.2021.108614",
+      "pmid": "33971221",
+      "access": "抄録のみ",
+      "evidence_tier": "T2",
+      "role": "VRE 株の VCM MIC >=40 ug/mL（下限値）と高用量硝子体内 VCM の in vivo 効果"
+    },
+    {
+      "id": "LaGrow_2017_mSphere",
+      "citation": "LaGrow AL, Coburn PS, Miller FC, et al. A Novel Biomimetic Nanosponge Protects the Retina from the Enterococcus faecalis Cytolysin. mSphere. 2017;2(6):e00335-17.",
+      "doi": "10.1128/mSphere.00335-17",
+      "pmid": "29202038",
+      "pmcid": "PMC5700372",
+      "access": "PMC full text",
+      "evidence_tier": "T1",
+      "role": "マウス E. faecalis 眼内炎の ERG 保持率と眼内菌数（6h 治療介入）。治療はナノスポンジでファージ・抗菌薬ではない"
+    },
+    {
+      "id": "Chen_2021_Microorg",
+      "citation": "Chen KJ, Sun MH, Hou CH, et al. Enterococcus faecalis Endophthalmitis: Clinical Settings, Antibiotic Susceptibility, and Management Outcomes. Microorganisms. 2021;9(5):918.",
+      "doi": "10.3390/microorganisms9050918",
+      "pmid": "33923356",
+      "pmcid": "PMC8146393",
+      "access": "PMC full text",
+      "evidence_tier": "T1",
+      "role": "臨床コホート n=37。原因菌頻度・最終視力 logMAR・20/400 到達率・眼球内容除去率・発症日数"
+    },
+    {
+      "id": "Chen_2009_OculImmunolInflamm",
+      "citation": "Chen KJ, Lai CC, Sun MH, et al. Postcataract endophthalmitis caused by Enterococcus faecalis. Ocul Immunol Inflamm. 2009;17(6):364-369.",
+      "doi": "10.3109/09273940903105110",
+      "pmid": "19831574",
+      "access": "抄録のみ",
+      "evidence_tier": "T2",
+      "role": "術後 E. faecalis 眼内炎 n=26 の視力予後（閾値 5/200）"
+    },
+    {
+      "id": "Rishi_2009_Retina",
+      "citation": "Rishi E, Rishi P, Nandi K, Shroff D, Therese KL. Endophthalmitis caused by Enterococcus faecalis: a case series. Retina. 2009;29(2):214-217.",
+      "doi": "10.1097/IAE.0b013e31818eccc7",
+      "pmid": "19050669",
+      "access": "抄録のみ",
+      "evidence_tier": "T2",
+      "role": "E. faecalis 眼内炎 n=26（混合病因）の最終視力 logMAR"
+    },
+    {
+      "id": "Shlezinger_2019_Viruses",
+      "citation": "Shlezinger M, Khalifa L, Houri-Haddad Y, et al. Eradication of Vancomycin-Resistant Enterococci by Combining Phage and Vancomycin. Viruses. 2019;11(10):954.",
+      "doi": "10.3390/v11100954",
+      "pmid": "31623253",
+      "pmcid": "PMC6833023",
+      "access": "PMC full text",
+      "evidence_tier": "T1",
+      "role": "VRE V583 の浮遊菌・72h バイオフィルムに対する EFLK1 単剤と VCM 併用（バイオマス・CFU）"
+    },
+    {
+      "id": "Sahu_2025_WJV",
+      "citation": "Sahu M, Vishwakarma RK, Karn SL, Nath G. Synergistic efficacy of phages along with vancomycin for eradication of vancomycin-resistant Enterococcus faecalis biofilms. World J Virol. 2025;14(2):95826.",
+      "doi": "10.5501/wjv.v14.i2.95826",
+      "pmid": "40575641",
+      "pmcid": "PMC12188910",
+      "access": "PMC full text",
+      "evidence_tier": "T1",
+      "role": "投与順序（ファージ先行・同時・抗菌薬先行）による log 減少とバイオフィルム残存率。2 週間バイオフィルム"
+    },
+    {
+      "id": "Ho_2018_AAC",
+      "citation": "Ho K, Huo W, Pas S, Dao R, Palmer KL. Loss-of-Function Mutations in epaR Confer Resistance to phiNPV1 Infection in Enterococcus faecalis OG1RF. Antimicrob Agents Chemother. 2018;62(10):e00758-18.",
+      "doi": "10.1128/AAC.00758-18",
+      "pmid": "30104266",
+      "pmcid": "PMC6153818",
+      "access": "Europe PMC Full-Text XML (previous research/Ho_2018_AAC__PMC6153818.xml)",
+      "evidence_tier": "T1",
+      "role": "受容体 Epa 喪失型ファージ耐性の増殖速度コストと吸着阻害。耐性株はダプトマイシン感受性が上昇",
+      "open_access": true,
+      "correction": "Earlier rounds recorded this source as non-open-access. It is in fact available in PMC and the full text has now been retrieved and verified: generation times 30.4 (WT) / 33.9 (OG1RF-C) / 27.8 (dbgsB) / 42.7 (depaR dbgsB) min in BHI, and adsorption about 95 percent (WT) versus 1 to 2 percent (epaR mutants) at 15 min."
+    },
+    {
+      "id": "FanaeiPirlar_2026_MicrobiolSpectr",
+      "citation": "Fanaei Pirlar R, et al. Novel lytic phages improve the antibiofilm activity of dalbavancin, daptomycin, and fosfomycin against vancomycin-resistant enterococci. Microbiol Spectr. 2026;14(1):e01818-25.",
+      "doi": "10.1128/spectrum.01818-25",
+      "pmid": "41258817",
+      "pmcid": "PMC12772233",
+      "access": "PMC full text",
+      "evidence_tier": "T1",
+      "role": "E. faecalis バイオフィルムの等温微小熱量測定による再増殖遅延（tMax）でのファージ-抗菌薬相乗性。併用薬は VCM ではない"
+    },
+    {
+      "id": "Kalangadan_2026_ArchMicrobiol",
+      "citation": "Kalangadan N, et al. Harnessing phage-ciprofloxacin synergy to overcome multidrug-resistant infections and biofilm persistence. Arch Microbiol. 2026;208(12).",
+      "doi": "10.1007/s00203-026-05223-8",
+      "pmid": "42799892",
+      "access": "抄録のみ",
+      "evidence_tier": "T2",
+      "role": "ファージ曝露 10 h での耐性出現とシプロフロキサシン併用によるバイオフィルム 75% 減少"
+    },
+    {
+      "id": "Moryl_2023_IntJMolSci",
+      "citation": "Moryl M, Palatynska-Ulatowska A, Maszewska A, et al. How Do Phages Disrupt the Structure of Enterococcus faecalis Biofilm? Int J Mol Sci. 2023;24(24):17260.",
+      "doi": "10.3390/ijms242417260",
+      "pmid": "38139094",
+      "pmcid": "PMC10744153",
+      "access": "PMC full text",
+      "evidence_tier": "T1",
+      "role": "バイオフィルム成熟度（1 日 vs 7 日）によるファージ効果の差とカクテルの優位性（MTT 法）"
+    },
+    {
+      "id": "El-Atrees_2022_SciRep",
+      "citation": "El-Atrees DM, El-Kased RF, Abbas AM, Yassien MA. Characterization and anti-biofilm activity of bacteriophages against urinary tract Enterococcus faecalis isolates. Sci Rep. 2022;12:13048.",
+      "doi": "10.1038/s41598-022-17275-z",
+      "pmid": "35906280",
+      "pmcid": "PMC9336127",
+      "access": "PMC full text",
+      "evidence_tier": "T1",
+      "role": "尿路分離株パネルの形成済みバイオフィルム（プレートおよび尿路カテーテル）に対するファージ効果"
+    },
+    {
+      "id": "Shlezinger_2019_PLoSOne",
+      "citation": "Shlezinger M, Coppenhagen-Glazer S, Gelman D, Beyth N, Hazan R. Phages in a thermoreversible sustained-release formulation targeting E. faecalis in vitro and in vivo. PLoS One. 2019;14(7):e0219599.",
+      "doi": "10.1371/journal.pone.0219599",
+      "pmid": "31291645",
+      "pmcid": "PMC6620107",
+      "access": "PMC full text",
+      "evidence_tier": "T1",
+      "role": "1 週間バイオフィルムに対する EFDG1/EFLK1 の遊離懸濁液と徐放製剤（ポロキサマー）の比較"
+    },
+    {
+      "id": "Oh_2021_Viruses",
+      "citation": "Oh H, et al. Comparison of Enterococcus faecalis Biofilm Removal Efficiency among Bacteriophage PBEF129, Its Endolysin, and Cefotaxime. Viruses. 2021;13(3):426.",
+      "doi": "10.3390/v13030426",
+      "pmid": "33800040",
+      "pmcid": "PMC7999683",
+      "access": "PMC full text",
+      "evidence_tier": "T2",
+      "role": "腸管上皮細胞上バイオフィルムに対するファージ・エンドライシン・セフォタキシムの比較。眼科系ではない"
+    },
+    {
+      "id": "Khalifa_2018_FrontMicrobiol",
+      "citation": "Khalifa L, Gelman D, Shlezinger M, et al. Defeating Antibiotic- and Phage-Resistant Enterococcus faecalis Using a Phage Cocktail in Vitro and in a Clot Model. Front Microbiol. 2018;9:326.",
+      "doi": "10.3389/fmicb.2018.00326",
+      "pmid": "29541067",
+      "pmcid": "PMC5835721",
+      "access": "PMC full text",
+      "evidence_tier": "T2",
+      "role": "フィブリンクロットモデルでの EFDG1/EFLK1 カクテル。耐性株への対処としてのカクテル効果"
+    },
+    {
+      "id": "Khalifa_2016_JOralMicrobiol",
+      "citation": "Khalifa L, Coppenhagen-Glazer S, Shlezinger M, Beyth N, Hazan R. Phage therapy against Enterococcus faecalis in dental root canals. J Oral Microbiol. 2016;8:32157.",
+      "doi": "10.3402/jom.v8.32157",
+      "pmid": "27640530",
+      "pmcid": "PMC5027333",
+      "access": "PMC full text（総説）",
+      "evidence_tier": "T3",
+      "role": "Khalifa 2015 AEM（PMID 25662974、全文取得不可）の EFDG1 バイオフィルム成績を総説経由で引用"
+    },
+    {
+      "id": "Lossouarn_2019_Viruses",
+      "citation": "Lossouarn J, Briet A, Moncaut E, Furlan S, Bouteau A, Son O, Leroy M, DuBow MS, Lecointe F, Serror P, Petit MA. Enterococcus faecalis Countermeasures Defeat a Virulent Picovirinae Bacteriophage. Viruses. 2019;11(1):48.",
+      "doi": "10.3390/v11010048",
+      "pmid": "30634666",
+      "pmcid": "PMC6356687",
+      "open_access": true,
+      "access": "Europe PMC Full-Text XML (previous research/Lossouarn_2019_Viruses__PMC6356687.xml)",
+      "evidence_tier": "T1",
+      "role": "Only located primary quantitative value for mu_res: phage-resistance mutation frequency 1.56 +/- 0.54 x 10-4 per cellular division by Luria-Delbruck fluctuation test. Host strain is cured of prophage 6 and lacks Abi-alpha so the wild-type frequency is expected to be lower."
+    },
+    {
+      "id": "Chatterjee_2019_InfectImmun",
+      "citation": "Chatterjee A, Johnson CN, Luong P, Hullahalli K, McBride SW, Schubert AM, Palmer KL, Carlson PE Jr, Duerkop BA. Bacteriophage Resistance Alters Antibiotic-Mediated Intestinal Expansion of Enterococci. Infect Immun. 2019;87(6):e00085-19.",
+      "doi": "10.1128/IAI.00085-19",
+      "pmid": "30936157",
+      "pmcid": "PMC6529655",
+      "open_access": false,
+      "access": "PMC web page readable; fullTextXML withheld by publisher so no local copy stored",
+      "evidence_tier": "T1",
+      "role": "In vitro growth cost of epa mutants (doubling time 31 min WT vs 35 min depaS and 33 min depaAC in BHI at 37C) and in vivo cost (epaS mutant colonised mouse gut about 33-fold lower from day 21). Also the main qualitative support for the model assumption that phage-resistant cells stay vancomycin susceptible: the epaS mutant showed increased susceptibility to vancomycin and daptomycin, but no MIC values appear in the text or tables (Fig 6 only)."
+    },
+    {
+      "id": "Fujiki_2025_MicrobiolSpectr",
+      "citation": "Fujiki J, Nakamura T, Kreimeyer H, Llorente C, Hsu CL, Mendler MH, Tu XM, Bluemel S, Schnabl B. Insertion sequence-mediated phage resistance contributes to attenuated colonization of cytolytic Enterococcus faecalis variants in the gut. Microbiol Spectr. 2025;13(5):e0330324.",
+      "doi": "10.1128/spectrum.03303-24",
+      "pmid": "40231830",
+      "pmcid": "PMC12054073",
+      "open_access": false,
+      "access": "PMC web page readable; fullTextXML withheld by publisher so no local copy stored",
+      "evidence_tier": "T2",
+      "role": "In vivo cost of spontaneous phage-resistant variants: mouse gut at 72 h WT 2.2e6 vs resistant 4.75e4 (ratio 0.022) and a second variant at the detection limit 2.5e2 (ratio 1.1e-4 UPPER BOUND); Caco-2 adherence 56.3 and 62.3 percent of WT. CAUTION the paper is internally inconsistent on units: Results writes CFU/mL while Methods and Fig 4A write CFU per mg of feces. Variants carry IS256-associated deletions and galE loss so effects are confounded."
+    },
+    {
+      "id": "Arens_2026_PLoSOne",
+      "citation": "Arens DK, Jensen M, Rose MA, Zamora HM, Huh EY, Hwang YY. Phage mediated growth inhibition and biofilm disruption of the endodontic pathogen Enterococcus faecalis. PLoS One. 2026;21(6):e0350657.",
+      "doi": "10.1371/journal.pone.0350657",
+      "pmid": "42308220",
+      "pmcid": "PMC13495677",
+      "open_access": true,
+      "access": "Europe PMC Full-Text XML (previous research/Arens_2026_PLoSOne__PMC13495677.xml)",
+      "evidence_tier": "T2",
+      "role": "Phage survivor floor in planktonic culture: Revolver reduced OG1RF to 3.13e4 CFU/mL at MOI 0.1 (>99.8 percent reduction). The authors read OD600 regrowth as outgrowth of resistant mutants but did not characterise the genetic basis and did not test re-sensitisation, so survivors cannot be assigned to resistance versus incomplete killing."
+    },
+    {
+      "id": "Kaviar_2022_MolBiolRep",
+      "citation": "Kaviar VH, Khoshnood S, Asadollahi P, Kalani BS, Maleki A, Yarahmadi S, Pakzad I. Survey on phenotypic resistance in Enterococcus faecalis: comparison between the expression of biofilm-associated genes in Enterococcus faecalis persister and non-persister cells. Mol Biol Rep. 2022;49(2):971-979.",
+      "doi": "10.1007/s11033-021-06915-8",
+      "pmid": "34751916",
+      "pmcid": null,
+      "open_access": false,
+      "access": "PubMed abstract only (no PMC record)",
+      "evidence_tier": "T2",
+      "role": "Vancomycin biofilm tolerance: all 91 vancomycin-susceptible biofilm-producing clinical isolates had MBCB >2500 ug/mL (LOWER BOUND) against a planktonic MIC below 1 ug/mL in 95.8 percent of 95 isolates, implying an MBCB/MIC ratio above 2500 versus the 256 used to fix eta_bio_A. Also the only located persister figure for E. faecalis: 3 of 91 isolates formed persisters, which is a STRAIN-level proportion and not the per-cell refractory fraction mu_res represents."
+    }
+  ],
+  "excluded_files": [
+    {
+      "file": "previous research/Kishimoto_Biofilm keratitis figure 04.pdf",
+      "reason": "Pseudomonas aeruginosa soft contact lens-associated keratitis (phiKPP12 / tobramycin), outside scope of E. faecalis postoperative endophthalmitis."
+    }
+  ],
+  "calibration_modes": {
+    "used_for_calibration": [
+      "in_vitro_plate",
+      "in_vitro_iol",
+      "in_vivo_mouse"
+    ],
+    "reference_only": [
+      "in_vitro_plate_other",
+      "in_vitro_device_other",
+      "in_vivo_mouse_other",
+      "clinical_cohort",
+      "param_phage_kinetics",
+      "param_vcm_pk",
+      "param_vcm_pd",
+      "param_resistance",
+      "param_synergy"
+    ],
+    "excluded": [
+      "in_vitro_iol_excluded"
+    ],
+    "note": "simulation/calibrate.py の CALIBRATION_MODES が参照。reference_only の行は事前分布・考察・妥当性の外部照合に使い、損失関数には入れない。"
+  },
+  "bounded_values": {
+    "note": "点推定ではなく下限値/上限値として報告された行。回帰や較正に点推定として使わない。",
+    "lower_bound": [
+      "LAPLANTE2009_VCM_MBEC_EFAE",
+      "LEE2021_VCM_MIC_VRE",
+      "KISH2019_VRE2_24H_CFU",
+      "AAC2019_EF24_NONE_CFU",
+      "SHLEZ2019_EF_PLANK_COMBO",
+      "SHLEZ2019_EF_BF_EXTRA",
+      "SHLE2019V_EFLK1_VCM15_72H_CFU"
+    ],
+    "upper_bound": [
+      "SHLE2019V_VCM15_72H_CFU",
+      "SAHU2025_BF_PHAGEONLY_BM"
+    ]
+  },
+  "identified_not_extracted": [
+    {
+      "citation": "Khalifa L, et al. Targeting Enterococcus faecalis biofilms with phage therapy. Appl Environ Microbiol. 2015.",
+      "doi": "10.1128/AEM.00096-15",
+      "pmid": "25662974",
+      "reason": "EFDG1 の一次文献だが PMC 全文が空で出版社サイトも取得不可。総説 Khalifa_2016_JOralMicrobiol 経由の T3 行のみ採用。"
+    },
+    {
+      "citation": "Ather M, et al. Pathogen-Associated Visual Outcomes Following Postprocedure Endophthalmitis. Am J Ophthalmol. 2026;283:72-80.",
+      "doi": "10.1016/j.ajo.2025.11.038",
+      "pmid": "41317830",
+      "reason": "視力予後が Streptococcus と Enterococcus の混合群の値で E. faecalis 単独ではない。"
+    },
+    {
+      "citation": "Todokoro D, et al. Postoperative Enterococcus faecalis endophthalmitis: virulence factors leading to poor visual outcome. Jpn J Ophthalmol. 2017;61(5):408-414.",
+      "doi": "10.1007/s10384-017-0527-8",
+      "pmid": "28707018",
+      "reason": "n=9。抄録に症例別の視力値がなく検証可能な定量値を抽出できず。esp 陽性 5/8 株の記載のみ。"
+    },
+    {
+      "citation": "Uchiyama J, et al. Isolation and characterization of a novel Enterococcus faecalis bacteriophage phiEF24C. FEMS Microbiol Lett. 2008;278(2):200-206.",
+      "pmid": "18096017",
+      "reason": "潜伏期・バーストサイズの一次文献だが全文が PMC になく抄録にも数値がない。Uchiyama_2011_PLoSOne が引用する既報値を T2 として採用。"
+    },
+    {
+      "citation": "Fujiki J, et al. Insertion sequence-mediated phage resistance in cytolytic Enterococcus faecalis variants. Microbiol Spectr. 2025;13(5):e0330324.",
+      "doi": "10.1128/spectrum.03303-24",
+      "pmid": "40231830",
+      "reason": "耐性機構（IS256, epaR, galE）の報告だが抄録に定量値がなく全文未取得。"
+    },
+    {
+      "citation": "Hakim 2025 (PMID 40223105), Jin 2023 (PMID 37243294), Moryl 2022 (PMID 36362722), Xiang 2026 (PMID 42843658), Nacaroglu 2026 (PMID 42070335), D'Andrea 2020 (PMID 31678321), Al-Zubidi 2019 (PMID 31451618)",
+      "reason": "定量値が図のみで本文に数値がない、または全文未取得。図のデジタイズで追加可能な保留候補。"
+    },
+    {
+      "source": "Teng F et al. Infect Immun 2009 (PMID 19581393)",
+      "reason": "epa mutants show reduced biofilm and attenuated murine peritonitis plus NPV-1 resistance but the PMC full text is empty and direct retrieval failed; abstract is qualitative only. Would add in vivo virulence cost values if obtained."
+    },
+    {
+      "source": "Chatterjee A et al. mBio 2020 (PMID 32127456)",
+      "reason": "growth curves are in figures only; no competitive index, MIC or biofilm numbers in the text."
+    },
+    {
+      "source": "Chatterjee 2019 Fig 6 vancomycin and daptomycin susceptibility",
+      "reason": "only concentrations plotted in the figure; no MIC values in text or tables, so the resistant-cells-stay-VCM-susceptible assumption is supported qualitatively but not quantified."
+    },
+    {
+      "source": "Kaviar 2022 MBCB",
+      "reason": "MBCB by microtiter plate is not the same endpoint as MBEC so it is recorded as a reference bound and not used to re-fix eta_bio_A."
+    }
+  ],
+  "parameter_provenance": {
+    "mu_res": {
+      "status": "single literature value located",
+      "literature": "Lossouarn_2019_Viruses 1.56e-4 per cellular division (T1)",
+      "caveats": [
+        "host strain lacks the Abi-alpha defence system so wild-type frequency is expected to be lower",
+        "planktonic not biofilm",
+        "phage Idefix not phiEF14H1",
+        "no per-cell persister fraction was found so mu_res still lumps genetic resistance with phenotypic tolerance"
+      ]
+    },
+    "cost_r": {
+      "status": "in vitro and in vivo values disagree by about 30-fold",
+      "literature_in_vitro": "Ho_2018_AAC ratio 0.90 and 0.71; Chatterjee_2019_InfectImmun ratio 0.886 and 0.939",
+      "literature_in_vivo": "Chatterjee_2019_InfectImmun gut colonisation ratio 0.030; Fujiki_2025_MicrobiolSpectr 0.022 and <=1.1e-4",
+      "caveats": [
+        "the model applies a single growth-rate cost derived from in vitro generation times in both modes",
+        "in vivo colonisation data come from the intestine not the eye and include bile-salt tolerance and adherence components that are not growth rate",
+        "Ho 2018 itself calls the WT and resistant generation times similar",
+        "resolved 2026-12-07: the in vivo gap is now carried by a separate parameter res_phag_gain, not by cost_r"
+      ]
+    },
+    "delta_ads": {
+      "status": "two independent derivations bracketing one order of magnitude",
+      "literature": "Uchiyama_2011_PLoSOne derived 2.763e-7 and Ho_2018_AAC derived 3.99e-8 mL/(CFU*h)",
+      "caveats": [
+        "both derivations require an assay cell density that neither paper states numerically",
+        "the model currently uses the Uchiyama value",
+        "2026-12-07 physical check: the adopted 2.763e-7 mL/(CFU*h) is 1.16-2.22 times the Smoluchowski diffusion limit for a perfectly absorbing cell (4*pi*D*a, phage D = 5.05e-8 cm2/s, cell radius 0.5-1.0 um), so it is not reachable by passive diffusion and the assumed assay density of 1e8 CFU/mL was too low. The Ho 2018-derived 3.994e-8 is 0.17-0.32 of the limit and is physically admissible. Measuring the assay cell density is the top data need for the dose axis (simulation/stochastic_report.md section 4)."
+      ]
+    },
+    "ads_res_frac": {
+      "status": "direct primary value located",
+      "literature": "Ho_2018_AAC 1 to 2 percent residual adsorption to epaR mutants (T1); model uses 0.02",
+      "caveats": [
+        "measured for phiNPV1 on OG1RF not phiEF14H1"
+      ]
+    },
+    "res_phag_gain": {
+      "status": "in vivo-only resistant-cell penalty; literature range admitted, value fitted to the ocular data",
+      "implemented": "multiplier on the neutrophil phagocytosis rate of B_r; acts only in the in vivo mode",
+      "literature_upper_extreme": "30, from the gut colonisation ratio 0.022-0.030 divided by the in vitro growth ratio 0.897 (Chatterjee_2019_InfectImmun, Fujiki_2025_MicrobiolSpectr)",
+      "calibrated": 1.76,
+      "finding": "the ocular in vivo data reject the transferred 30-fold penalty: imposing it raises the stage-2 loss about 5-fold (0.093 -> 0.466) and eradicates the resistant compartment under every condition, so the observed survivor floor is lost. The data support about 1.8-fold.",
+      "caveats": [
+        "the mechanism in the source papers is loss of bile-salt tolerance and of adherence (Caco-2 adherence 0.563 of WT), not phagocytosis; representing it as phagocytic susceptibility is an assumption (T3)",
+        "representing it instead as reduced attachment would require a resistant biofilm compartment (an 11th state variable)",
+        "the source colonisation data are murine intestine, not eye"
+      ]
+    }
+  }
+}

@@ -1,0 +1,20 @@
+# 内部作業記録（非公開）
+README_internal.md
+
+# 出典論文の全文は出版社の著作物のため再配布しない（索引の README のみ公開）
+previous research/*
+!previous research/README.md
+
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.venv/
+venv/
+
+# OS / エディタ
+Thumbs.db
+desktop.ini
+.DS_Store
+.idea/
+.vscode/

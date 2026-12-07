@@ -1,0 +1,104 @@
+{
+  "screening_length_mm": 0.6871008115120403,
+  "clearance_per_h": 0.03850817669777474,
+  "d_eps_cm2_h": 1.8180000000000002e-05,
+  "biofilm": {
+    "thickness_um": 49.81249999999999,
+    "penetration_depth_um": 0.38545036901095847,
+    "front_velocity_measured_um_h": 93.52498473204625,
+    "front_velocity_fisher_um_h": 95.34149149242423,
+    "sweep_time_h": 0.5326116881249999,
+    "required_for_observed_floor": {
+      "v_required_um_h": 8.284333793902778,
+      "d_eps_required_cm2_h": 1.372603728175992e-07,
+      "d_eps_over_water": 0.0007550075512519209
+    }
+  },
+  "reach_uniform": [
+    {
+      "geometry": "マウス眼 (V=0.01 mL, 感染巣 a=0.3 mm)",
+      "source": "uniform",
+      "source_radius_mm": NaN,
+      "focus_radius_mm": 0.3,
+      "outer_radius_mm": 1.341524245021,
+      "shell_thickness_mm": 1.0415242450210003,
+      "screening_length_mm": 0.6871008115120403,
+      "p_reach": 0.23527770021528963,
+      "p_cleared": 0.764722299783679,
+      "p_remaining": 9.994119081594565e-13,
+      "nodes": 68
+    },
+    {
+      "geometry": "ヒト眼 (V=4 mL, IOL a=1.5 mm)",
+      "source": "uniform",
+      "source_radius_mm": NaN,
+      "focus_radius_mm": 1.5,
+      "outer_radius_mm": 9.85903783176799,
+      "shell_thickness_mm": 8.35903783176799,
+      "screening_length_mm": 0.6871008115120403,
+      "p_reach": 0.007076274458926651,
+      "p_cleared": 0.992923725455861,
+      "p_remaining": 8.521812895498481e-11,
+      "nodes": 110
+    }
+  ],
+  "reach_bolus": [
+    {
+      "inject_radius_mm": 2,
+      "p_reach_shell": 0.3590370254221619,
+      "ed50_shell": 1.850300830200473,
+      "p_reach_point": 0.36226571137120855,
+      "ed50_point": 1.8302939662708326
+    },
+    {
+      "inject_radius_mm": 3,
+      "p_reach_shell": 0.05874693689191073,
+      "ed50_shell": 13.208722249542097,
+      "p_reach_point": 0.05634662439809958,
+      "ed50_point": 13.786421050331025
+    },
+    {
+      "inject_radius_mm": 4,
+      "p_reach_shell": 0.008997028267302826,
+      "ed50_shell": 88.18333471735114,
+      "p_reach_point": 0.009859640946070907,
+      "ed50_point": 80.43783521299996
+    },
+    {
+      "inject_radius_mm": 5,
+      "p_reach_shell": 0.0020486819663930716,
+      "ed50_shell": 388.44484174575973,
+      "p_reach_point": 0.0018402762424924346,
+      "ed50_point": 432.4743169301864
+    },
+    {
+      "inject_radius_mm": 6,
+      "p_reach_shell": 0.0004249449019175498,
+      "ed50_shell": 1874.0379872692604,
+      "p_reach_point": 0.0003577945378544748,
+      "ed50_point": 2225.819792138128
+    },
+    {
+      "inject_radius_mm": 7,
+      "p_reach_shell": 5.947810300637253e-05,
+      "ed50_shell": 13391.307363082244,
+      "p_reach_point": 7.155151758589218e-05,
+      "ed50_point": 11131.634956157552
+    },
+    {
+      "inject_radius_mm": 8,
+      "p_reach_shell": 1.459395760435651e-05,
+      "ed50_shell": 54577.732521312406,
+      "p_reach_point": 1.4606926207662855e-05,
+      "ed50_point": 54529.27595714822
+    },
+    {
+      "inject_radius_mm": 9,
+      "p_reach_shell": 3.203573381922897e-06,
+      "ed50_shell": 248631.43971323513,
+      "p_reach_point": 3.0292718256207143e-06,
+      "ed50_point": 262937.48743384867
+    }
+  ],
+  "p_lyse": 0.8702301672165852
+}
