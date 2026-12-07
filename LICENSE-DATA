@@ -1,0 +1,61 @@
+Creative Commons Attribution 4.0 International (CC BY 4.0)
+
+Copyright (c) 2026 saruko
+
+The data and prose portions of this repository are licensed under the
+Creative Commons Attribution 4.0 International License. To view a copy of
+this license, visit:
+
+  https://creativecommons.org/licenses/by/4.0/
+
+The full legal code is at:
+
+  https://creativecommons.org/licenses/by/4.0/legalcode
+
+
+WHAT THIS COVERS
+----------------
+
+  data/biofilm_endophthalmitis_literature_data.csv
+  data/source_citations.json
+  all *.md files (protocol, reports, logs, READMEs)
+  simulation/*.json   (calibrated parameters and numerical results)
+  simulation/*.png    (generated figures)
+
+Software in this repository (`simulation/*.py`, `simulation/app.html`) is
+licensed separately under the MIT License -- see LICENSE.
+
+
+HOW TO ATTRIBUTE
+----------------
+
+You are free to share and adapt this material, including commercially,
+provided you give appropriate credit. A suitable attribution is:
+
+  phage-endophthalmitis-model (saruko), CC BY 4.0,
+  https://github.com/saruko/phage-endophthalmitis-model
+
+If you modify the material, please say so, and do not imply that the
+original author endorses your modification.
+
+
+THIRD-PARTY MATERIAL
+--------------------
+
+The dataset records quantitative values extracted from published
+scientific papers, together with the provenance of each value. The
+extracted values and this compilation are covered by the license above.
+The cited publications themselves are NOT included in this repository and
+remain the copyright of their respective publishers; `previous research/
+README.md` lists each source and how to obtain it.
+
+Nothing in this license grants rights in those third-party publications.
+
+
+NO WARRANTY, AND NOT CLINICAL ADVICE
+------------------------------------
+
+All numerical values in this repository are model predictions derived from
+published literature, not new experimental measurements, and are
+unvalidated. The material is provided as-is, without warranty of any kind,
+and must not be used to guide the treatment of patients.

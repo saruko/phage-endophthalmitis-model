@@ -115,6 +115,8 @@ Grid-spacing and time-step convergence checks, and numerical agreement between t
 ```text
 phage-endophthalmitis-model/
 ├── README.md                                        # this file (EN / JA)
+├── LICENSE                                           # MIT (code)
+├── LICENSE-DATA                                      # CC BY 4.0 (data and prose)
 ├── research_protocol_biofilm_v1.md                  # research protocol (background, hypotheses, equations, validation plan)
 ├── search_log.md                                    # literature search, extraction, exclusion and open-gap log
 ├── previous research/
@@ -200,6 +202,29 @@ python -m unittest simulation.test_model simulation.test_stochastic simulation.t
 ```
 
 In order: calibration and the goodness-of-fit report; generation of the browser simulator; the stochastic extension; spatial reaction-diffusion; the spatial stochastic process; and the automated verification tests (about 200 s).
+
+---
+
+## 8. License
+
+| Part | License |
+|---|---|
+| Software (`simulation/*.py`, `simulation/app.html`) | MIT - see [LICENSE](LICENSE) |
+| Data and prose (`data/*`, all `*.md`, `simulation/*.json`, `simulation/*.png`) | CC BY 4.0 - see [LICENSE-DATA](LICENSE-DATA) |
+
+If you use the dataset or the model predictions, please cite:
+
+```
+phage-endophthalmitis-model (saruko), CC BY 4.0,
+https://github.com/saruko/phage-endophthalmitis-model
+```
+
+Full texts of the cited publications are not part of this repository and
+remain the copyright of their respective publishers.
+
+**Not clinical advice.** Every value here is an unvalidated model prediction
+from published literature, not a new measurement, and must not be used to
+guide the treatment of patients.
 
 ---
 
@@ -320,6 +345,8 @@ In order: calibration and the goodness-of-fit report; generation of the browser 
 ```text
 phage-endophthalmitis-model/
 ├── README.md                                        # 本ファイル（EN / JA）
+├── LICENSE                                           # MIT（コード）
+├── LICENSE-DATA                                      # CC BY 4.0（データ・文書）
 ├── research_protocol_biofilm_v1.md                  # 研究プロトコル（背景・仮説・数式・検証実験計画）
 ├── search_log.md                                    # 文献検索・データ抽出・除外・未充足ログ
 ├── previous research/
@@ -406,3 +433,23 @@ python -m unittest simulation.test_model simulation.test_stochastic simulation.t
 ```
 
 順に、較正と適合度レポート、ブラウザ版シミュレータの生成、確率的拡張、空間反応拡散、空間確率過程、自動検証テスト（約 200 秒）です。
+
+---
+
+## 8. ライセンス
+
+| 対象 | ライセンス |
+|---|---|
+| コード（`simulation/*.py`, `simulation/app.html`） | MIT―[LICENSE](LICENSE) |
+| データ・文書（`data/*`, 全 `*.md`, `simulation/*.json`, `simulation/*.png`） | CC BY 4.0―[LICENSE-DATA](LICENSE-DATA) |
+
+データセットまたはモデル予測を利用する場合は次を引用してください。
+
+```
+phage-endophthalmitis-model (saruko), CC BY 4.0,
+https://github.com/saruko/phage-endophthalmitis-model
+```
+
+引用した論文の全文は本リポジトリに含まれず、著作権は各出版社に帰属します。
+
+**臨床判断に用いないでください。** 本リポジトリの数値はすべて公開文献に基づく未検証のモデル予測であり、新規の実測値ではありません。患者の治療方針の決定に使用してはなりません。
