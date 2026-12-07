@@ -212,6 +212,8 @@ In order: calibration and the goodness-of-fit report; generation of the browser 
 | Software (`simulation/*.py`, `simulation/app.html`) | MIT - see [LICENSE](LICENSE) |
 | Data and prose (`data/*`, all `*.md`, `simulation/*.json`, `simulation/*.png`) | CC BY 4.0 - see [LICENSE-DATA](LICENSE-DATA) |
 
+`LICENSE` holds the bare MIT text so that it is machine-detectable; the per-file scope of each license is the table above.
+
 If you use the dataset or the model predictions, please cite:
 
 ```
@@ -442,6 +444,8 @@ python -m unittest simulation.test_model simulation.test_stochastic simulation.t
 |---|---|
 | コード（`simulation/*.py`, `simulation/app.html`） | MIT―[LICENSE](LICENSE) |
 | データ・文書（`data/*`, 全 `*.md`, `simulation/*.json`, `simulation/*.png`） | CC BY 4.0―[LICENSE-DATA](LICENSE-DATA) |
+
+`LICENSE` は機械判定のため MIT の法文のみを置いています。ファイル種別ごとの適用範囲は上記の表で定めます。
 
 データセットまたはモデル予測を利用する場合は次を引用してください。
 
